@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Quote
+{% endblock %}
+
+{% block main %}
+    <!-- https://memegen.link/ -->
+    <!-- https://knowyourmeme.com/memes/grumpy-cat -->
+    <p>A share of {{ stock["name"] }} ({{ stock["symbol"] }}) costs {{ price }}.</p>
+{% endblock %}
